@@ -1,0 +1,49 @@
+{
+  "id": "kpop-songs",
+  "name": "K-pop 歌曲",
+  "description": "一些知名 K-pop 歌曲（MVP 数据集）。",
+  "entries": [
+    {
+      "id": "dynamite",
+      "canonicalName": "Dynamite",
+      "aliases": ["BTS - Dynamite"],
+      "type": "work",
+      "structuredFacts": {
+        "mainArtist": "BTS",
+        "releaseYear": 2020
+      },
+      "textFacts": [
+        { "id": "t1", "text": "Dynamite is a song by BTS." },
+        { "id": "t2", "text": "Dynamite was released in 2020." }
+      ]
+    },
+    {
+      "id": "fancy",
+      "canonicalName": "FANCY",
+      "aliases": ["TWICE - FANCY", "Fancy"],
+      "type": "work",
+      "structuredFacts": {
+        "mainArtist": "TWICE",
+        "releaseYear": 2019
+      },
+      "textFacts": [
+        { "id": "t1", "text": "FANCY is a song by TWICE." },
+        { "id": "t2", "text": "FANCY was released in 2019." }
+      ]
+    },
+    {
+      "id": "gangnamstyle",
+      "canonicalName": "Gangnam Style",
+      "aliases": ["PSY - Gangnam Style"],
+      "type": "work",
+      "structuredFacts": {
+        "mainArtist": "PSY",
+        "releaseYear": 2012
+      },
+      "textFacts": [
+        { "id": "t1", "text": "Gangnam Style is a song by PSY." },
+        { "id": "t2", "text": "Gangnam Style was released in 2012." }
+      ]
+    }
+  ]
+}

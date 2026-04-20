@@ -1,0 +1,40 @@
+{
+  "id": "kpop-solo-artists",
+  "name": "K-pop Solo 歌手",
+  "description": "一些知名 K-pop Solo 歌手（MVP 数据集）。",
+  "entries": [
+    {
+      "id": "iu",
+      "canonicalName": "IU",
+      "aliases": ["아이유", "Lee Ji-eun", "이지은"],
+      "type": "person",
+      "structuredFacts": {
+        "country": "South Korea",
+        "debutYear": 2008
+      },
+      "textFacts": [{ "id": "t1", "text": "IU is a South Korean solo artist." }]
+    },
+    {
+      "id": "taeyeon",
+      "canonicalName": "TAEYEON",
+      "aliases": ["태연", "Kim Tae-yeon", "김태연"],
+      "type": "person",
+      "structuredFacts": {
+        "country": "South Korea",
+        "debutYear": 2015
+      },
+      "textFacts": [{ "id": "t1", "text": "TAEYEON is a South Korean solo artist." }]
+    },
+    {
+      "id": "gdragon",
+      "canonicalName": "G-DRAGON",
+      "aliases": ["지드래곤", "Kwon Ji-yong", "권지용"],
+      "type": "person",
+      "structuredFacts": {
+        "country": "South Korea",
+        "debutYear": 2009
+      },
+      "textFacts": [{ "id": "t1", "text": "G-DRAGON is a South Korean solo artist." }]
+    }
+  ]
+}

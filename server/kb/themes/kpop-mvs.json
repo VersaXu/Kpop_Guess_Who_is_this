@@ -1,0 +1,49 @@
+{
+  "id": "kpop-mvs",
+  "name": "K-pop MV",
+  "description": "一些知名 K-pop MV（MVP 数据集）。",
+  "entries": [
+    {
+      "id": "ddu-du-ddu-du",
+      "canonicalName": "DDU-DU DDU-DU (MV)",
+      "aliases": ["BLACKPINK - DDU-DU DDU-DU", "DDU-DU DDU-DU MV"],
+      "type": "work",
+      "structuredFacts": {
+        "mainArtist": "BLACKPINK",
+        "releaseYear": 2018
+      },
+      "textFacts": [
+        { "id": "t1", "text": "DDU-DU DDU-DU (MV) is by BLACKPINK." },
+        { "id": "t2", "text": "DDU-DU DDU-DU (MV) was released in 2018." }
+      ]
+    },
+    {
+      "id": "kill-this-love",
+      "canonicalName": "Kill This Love (MV)",
+      "aliases": ["BLACKPINK - Kill This Love", "Kill This Love MV"],
+      "type": "work",
+      "structuredFacts": {
+        "mainArtist": "BLACKPINK",
+        "releaseYear": 2019
+      },
+      "textFacts": [
+        { "id": "t1", "text": "Kill This Love (MV) is by BLACKPINK." },
+        { "id": "t2", "text": "Kill This Love (MV) was released in 2019." }
+      ]
+    },
+    {
+      "id": "what-is-love",
+      "canonicalName": "What is Love? (MV)",
+      "aliases": ["TWICE - What is Love?", "What is Love MV"],
+      "type": "work",
+      "structuredFacts": {
+        "mainArtist": "TWICE",
+        "releaseYear": 2018
+      },
+      "textFacts": [
+        { "id": "t1", "text": "What is Love? (MV) is by TWICE." },
+        { "id": "t2", "text": "What is Love? (MV) was released in 2018." }
+      ]
+    }
+  ]
+}

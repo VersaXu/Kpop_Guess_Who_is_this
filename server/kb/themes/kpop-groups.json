@@ -1,0 +1,55 @@
+{
+  "id": "kpop-groups",
+  "name": "K-pop 团体",
+  "description": "一些知名 K-pop 团体（MVP 数据集）。",
+  "entries": [
+    {
+      "id": "bts",
+      "canonicalName": "BTS",
+      "aliases": ["Bangtan Sonyeondan", "방탄소년단"],
+      "type": "group",
+      "structuredFacts": {
+        "country": "South Korea",
+        "debutYear": 2013,
+        "company": "BIGHIT MUSIC",
+        "groupGender": "male"
+      },
+      "textFacts": [
+        { "id": "t1", "text": "BTS debuted in 2013." },
+        { "id": "t2", "text": "BTS is a South Korean group." }
+      ]
+    },
+    {
+      "id": "blackpink",
+      "canonicalName": "BLACKPINK",
+      "aliases": ["블랙핑크"],
+      "type": "group",
+      "structuredFacts": {
+        "country": "South Korea",
+        "debutYear": 2016,
+        "company": "YG娱乐",
+        "groupGender": "female"
+      },
+      "textFacts": [
+        { "id": "t1", "text": "BLACKPINK debuted in 2016." },
+        { "id": "t2", "text": "BLACKPINK is under YG Entertainment." }
+      ]
+    },
+    {
+      "id": "twice",
+      "canonicalName": "TWICE",
+      "aliases": ["트와이스"],
+      "type": "group",
+      "structuredFacts": {
+        "country": "South Korea",
+        "debutYear": 2015,
+        "company": "JYP娱乐",
+        "groupGender": "female"
+      },
+      "textFacts": [
+        { "id": "t1", "text": "TWICE debuted in 2015." },
+        { "id": "t2", "text": "TWICE is under JYP Entertainment." }
+      ]
+    }
+  ]
+}

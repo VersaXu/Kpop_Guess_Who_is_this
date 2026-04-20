@@ -1,0 +1,40 @@
+{
+  "id": "kpop-events",
+  "name": "K-pop 事件/节目",
+  "description": "一些 K-pop 相关的颁奖礼/节目（MVP 数据集）。",
+  "entries": [
+    {
+      "id": "kcon",
+      "canonicalName": "KCON",
+      "aliases": ["케이콘"],
+      "type": "event",
+      "structuredFacts": {
+        "country": "South Korea",
+        "startYear": 2012
+      },
+      "textFacts": [{ "id": "t1", "text": "KCON is a K-pop convention and music festival series." }]
+    },
+    {
+      "id": "melon-music-awards",
+      "canonicalName": "Melon Music Awards",
+      "aliases": ["MMA", "멜론 뮤직 어워드"],
+      "type": "event",
+      "structuredFacts": {
+        "country": "South Korea",
+        "startYear": 2005
+      },
+      "textFacts": [{ "id": "t1", "text": "Melon Music Awards is a South Korean music awards ceremony." }]
+    },
+    {
+      "id": "gaon-chart-music-awards",
+      "canonicalName": "Gaon Chart Music Awards",
+      "aliases": ["Circle Chart Music Awards", "가온차트 뮤직 어워즈"],
+      "type": "event",
+      "structuredFacts": {
+        "country": "South Korea",
+        "startYear": 2011
+      },
+      "textFacts": [{ "id": "t1", "text": "Gaon Chart Music Awards is a South Korean music awards ceremony." }]
+    }
+  ]
+}
